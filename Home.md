@@ -1,6 +1,6 @@
 Welcome to the InfiniMood wiki!
 
-[Product Backlog]()
+[Product Backlog](/Product-Backlog)
 
 [UI Mockup and Storyboard]()
 
