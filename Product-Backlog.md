@@ -62,3 +62,23 @@ As a participant, I want to see a map of the mood events (showing their emotiona
 
 US 06.03.01
 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations).
+
+|  ID | Requirement                                                                                                                                                                               | Size | Risk |
+|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|------|
+| 1   | As a participant, I want to add a mood event to my mood history, each  event with the current date and time, a required emotional state,  optional reason, and optional social situation. | 2    | Low  |
+| 2   | centered                                                                                                                                                                                  |      |      |
+| 3   | right-aligned                                                                                                                                                                             |      |      |
+| 4   |                                                                                                                                                                                           |      |      |
+| 5   |                                                                                                                                                                                           |      |      |
+| 6   |                                                                                                                                                                                           |      |      |
+| 7   |                                                                                                                                                                                           |      |      |
+| 8   |                                                                                                                                                                                           |      |      |
+| 9   |                                                                                                                                                                                           |      |      |
+| 10  |                                                                                                                                                                                           |      |      |
+| 11  |                                                                                                                                                                                           |      |      |
+| 12  |                                                                                                                                                                                           |      |      |
+| 13  |                                                                                                                                                                                           |      |      |
+| 14  |                                                                                                                                                                                           |      |      |
+| 15  |                                                                                                                                                                                           |      |      |
+| 16  |                                                                                                                                                                                           |      |      |
+| 17  |                                                                                                                                                                                           |      |      |
