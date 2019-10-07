@@ -41,7 +41,7 @@ As a participant, I want to view as a list my mood history, sorted by date and t
 US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
 
-#Mood Following and Sharing
+#### Mood Following and Sharing
 
 US 05.01.01
 As a participant, I want to ask another participant to follow their most recent mood event.
