@@ -1,4 +1,4 @@
-![imgur link](https://imgur.com/SXNMywN)
+![](https://i.imgur.com/SXNMywN.png)
 
 Hey guys, this is a link to my first attempt at a UML diagram, feel free to let me know what could be improved, or improve it yourself. 
 
