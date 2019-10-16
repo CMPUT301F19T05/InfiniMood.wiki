@@ -3,7 +3,7 @@ ___
 
 **Emoticon** : :smile: 
 
-**Accent Colour** : #96ff96
+**Accent Colour** : #78ff78
 ___
 **Mood** : Sad
 
