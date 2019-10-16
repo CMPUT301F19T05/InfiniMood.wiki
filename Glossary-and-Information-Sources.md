@@ -16,4 +16,4 @@
 
 ## Information Sources
 
-Information : Source
+N/A
