@@ -29,3 +29,15 @@ ___
 
 **Accent Colour** : #4d6ec9
 ___
+**Mood** : In Love
+
+**Emoticon** : :heart_eyes:   
+
+**Accent Colour** : #fb91ff
+___
+**Mood** : Sleepy
+
+**Emoticon** : :sleeping: 
+
+**Accent Colour** : #a9b1c9
+___
