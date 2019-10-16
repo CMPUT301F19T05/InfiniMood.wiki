@@ -1,5 +1,7 @@
 [Back to Home](https://github.com/CMPUT301F19T05/InfiniMood/wiki)
 
+To edit the table, paste the markdown into https://www.tablesgenerator.com/markdown_tables
+
 | ID | Requirement                                                                                                                                   | Rationale                                                                                                                                      | Size | Risk   |
 |----|-----------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|------|--------|
 | 1  | There is a mood history to contain user's mood events.                                                                                        | Users should be able to view their past mood events, so mood events need to be stored.                                                         | 2    | Low    |
