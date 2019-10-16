@@ -27,5 +27,5 @@ ___
 
 **Emoticon** : :cry:  
 
-**Accent Colour** : #82b2ff
+**Accent Colour** : #4d6ec9
 ___
