@@ -1,5 +1,7 @@
 Welcome to the InfiniMood wiki!
 
+![Logo](https://raw.githubusercontent.com/CMPUT301F19T05/InfiniMood/master/img/logo.png)
+
 ## Meet the Team
 
 taekun (@luketk97)
