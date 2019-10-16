@@ -16,4 +16,4 @@
 
 ## Information Sources
 
-N/A
+**Emoticons** : https://www.google.com/get/noto/help/emoji/
