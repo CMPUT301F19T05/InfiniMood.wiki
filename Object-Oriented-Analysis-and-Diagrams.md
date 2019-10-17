@@ -2,6 +2,8 @@
 
 ## UML Diagram
 
+Note: Colors are used to distinguish between crossing lines, colors do not have any special meaning.
+
 *Click image to zoom*
 
 [![UML Diagram](https://raw.githubusercontent.com/CMPUT301F19T05/InfiniMood/master/img/uml.png)](https://raw.githubusercontent.com/CMPUT301F19T05/InfiniMood/master/img/uml.png)
