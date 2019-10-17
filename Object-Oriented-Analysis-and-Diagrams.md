@@ -2,7 +2,7 @@
 
 ## UML Diagram
 
-Note: Colors are used to distinguish between crossing lines, colors do not have any special meaning.
+Note: Colors are used to distinguish between crossing lines, colors do not have any special meanings.
 
 *Click image to zoom*
 
