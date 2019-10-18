@@ -3,6 +3,7 @@
 
 ## UI Mockup
 
+Requirement ID's are taken from the backlog wiki page [Backlog link](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Product-Backlog)
 ___
 
 
@@ -13,7 +14,7 @@ ___
 **Activity** : `LoginActivity`
 
 **Requirements Covered** : 
-
+- Requirements #12, 13, 26, 27
 ___
 
 
@@ -23,17 +24,14 @@ ___
 **Activity** : `FollowRequestActivity`
 
 **Requirements Covered** :
-
+- Requirements #18
 ___
 
 
-### Followers
+### Following
 ![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/Following.png?raw=true)
 
 **Activity** : `FollowRequestActivity`
-
-**Requirements Covered** :
-
 ___
 
 
@@ -43,7 +41,7 @@ ___
 **Activity** : `MoodMapActivity`
 
 **Requirements Covered** :
-
+- Requirements #22, 23, 24, 25
 ___
 
 
@@ -53,7 +51,7 @@ ___
 **Activity** : `MoodHistoryActivity`
 
 **Requirements Covered** :
-
+- Requirements #1, 4, 5, 6, 7, 8, 14, 15, 16, 19, 20
 ___
 
 
@@ -63,7 +61,7 @@ ___
 **Activity** : `UserProfileActivity`
 
 **Requirements Covered** :
-
+- Requirements #12, 28
 ___
 
 
@@ -73,7 +71,7 @@ ___
 **Activity** : `SearchUserActivity`
 
 **Requirements Covered** :
-
+- Requirements #17
 ___
 
 
@@ -83,5 +81,5 @@ ___
 **Activity** : `CreateAccountActivity`
 
 **Requirements Covered** :
-
+- Requirements #13, 26, 27
 ___
