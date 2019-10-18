@@ -17,6 +17,14 @@ ___
 - Requirements #12, 13, 26, 27
 ___
 
+### Add-Edit Mood Event
+
+![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/Add-Edit%20Mood%20Event.png?raw=true)
+
+**Activity** : `MoodCreateEditActivity`
+
+**Requirements Covered** : 
+- Requirements #2, 3, 7, 8, 9, 10, 11, 21
 
 ### Follow Request
 ![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/Followers-Follow%20Requests.png?raw=true)
