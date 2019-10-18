@@ -20,4 +20,4 @@
 
 ## License
 
-This project is licensed under GNU GPL version 3 or later. For the list of open source components used by this project, please refer to the [Information Sources](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Glossary-and-Information-Sources#information-sources) page. 
+This project is licensed under GNU GPL version 3 or later.
