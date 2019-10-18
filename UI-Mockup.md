@@ -50,7 +50,7 @@ ___
 ### Mood History
 ![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/History.png?raw=true)
 
-**Activity** : `MoodHistoryActivity
+**Activity** : `MoodHistoryActivity`
 
 **Requirements Covered** :
 
