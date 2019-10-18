@@ -20,7 +20,9 @@ beckingh (@Tyler123231)
 
 [Product Backlog](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Product-Backlog)
 
-[UI Mockup and Storyboard](https://github.com/CMPUT301F19T05/InfiniMood/wiki/UI-Mockup-and-Storyboard)
+[UI Mockup](https://github.com/CMPUT301F19T05/InfiniMood/wiki/UI-Mockup)
+
+[UI Storyboard](https://github.com/CMPUT301F19T05/InfiniMood/wiki/UI-Storyboard)
 
 [Object-Oriented Analysis and Diagrams](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Object-Oriented-Analysis-and-Diagrams)
 
