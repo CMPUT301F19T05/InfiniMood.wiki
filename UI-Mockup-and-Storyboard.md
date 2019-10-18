@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/CMPUT301F19T05/InfiniMood/wiki)
 
-<!--
+
 ## UI Mockup
 
 ### User login
@@ -12,7 +12,7 @@
 **Requirements Covered** : 
 
 ## Storyboard
--->
+
 
 *Click image to zoom.*
 
