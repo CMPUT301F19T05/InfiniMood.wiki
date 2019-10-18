@@ -11,6 +11,13 @@
 
 **Requirements Covered** : 
 
+
+### Followers/Follow Request
+![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/Followers-Follow%20Requests.png?raw=true)
+
+**Activity** :
+
+**Requirements Covered** :
 ## Storyboard
 
 
