@@ -6,9 +6,9 @@
 
 ![Startup screen](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/doc/uiMockup/On%20Startup.png?raw=true)
 
-*Activity* : `LoginActivity`
+**Activity** : `LoginActivity`
 
-*Requirements Covered* : 
+**Requirements Covered** : 
 
 ## Storyboard
 
