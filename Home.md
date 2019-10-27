@@ -32,6 +32,10 @@ beckingh (@Tyler123231)
 
 [Task Division](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Task-Division)
 
+## Android Support
+
+Only Android 4.1 and above (SDK 16) will be supported. SDK 16 is required for Firestore Authentication.
+
 ## License
 
 This project is licensed under GNU GPL version 3 or later. For the list of open source components used by this project, please refer to the [Information Sources](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Glossary-and-Information-Sources#information-sources) page. 
