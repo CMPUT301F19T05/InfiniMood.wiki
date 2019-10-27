@@ -38,8 +38,8 @@ beckingh (@Tyler123231)
 
 1. Clone this repository
 1. Create a Firebase project
-1. Setup authentication and Firestore, Firestore rules can be found [here](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/etc/firestore-rules.txt)
 1. Download `google-services.json` to `/src/app`
+1. Setup authentication and Firestore, Firestore rules can be found [here](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/etc/firestore-rules.txt)
 1. Open `/src` in Android Studio and build
 
 ## Android Support
