@@ -30,7 +30,7 @@ beckingh (@Tyler123231)
 
 ## Project Part 3
 
-Task Division
+[Task Division](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Task-Division)
 
 ## License
 
