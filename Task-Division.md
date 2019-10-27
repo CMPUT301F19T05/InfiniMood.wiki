@@ -10,7 +10,8 @@
 
 ## haiyang3 (@jspenguin2017)
 
-* Firestore Authentication
+* Firestore setup
+* User profile UI
 
 ## wfenton (@willfenton)
 
