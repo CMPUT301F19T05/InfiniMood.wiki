@@ -44,7 +44,7 @@ beckingh (@Tyler123231)
 
 ## Android Support
 
-Only Android 4.1 and above (SDK 16) will be supported. SDK 16 is required for Firestore Authentication.
+Only Android 5 and above (SDK 21) will be supported. SDK 21 is required for date picker.
 
 ## License
 
