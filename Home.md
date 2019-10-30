@@ -44,7 +44,7 @@ beckingh (@Tyler123231)
 
 ## Android Support
 
-Only Android 5 and above (SDK 23) will be supported. SDK 23 is required for time picker.
+Only Android 6 and above (SDK 23) will be supported. SDK 23 is required for time picker.
 
 ## License
 
