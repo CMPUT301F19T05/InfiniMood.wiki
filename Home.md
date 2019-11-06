@@ -32,6 +32,8 @@ beckingh (@Tyler123231)
 
 [Task Division](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Task-Division)
 
+[Intent Testing](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Intent-Testing)
+
 ## Building
 
 *For team members, if you don't need to have access to the Firestore console, you can simply download `google-services.json` from Slack pinned message.*
