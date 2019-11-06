@@ -2,19 +2,31 @@
 
 ## taekun (@luketk97)
 
+* Following UI
+
 ## jzong (@jonong1)
+
+* Google Map API setup
+* Map UI
 
 ## jnrizvi (@jnrizvi)
 
 * Add/Edit Mood UI
+* Mood history UI
 
 ## haiyang3 (@jspenguin2017)
 
-* Firestore setup
+* Firestore setup for creating accounts and login
 * User profile UI
+* Update wiki
 
 ## wfenton (@willfenton)
 
+* Firestore setup for storing moods
+* Reading mood history from Firestore
+* Styling, icon, and UI refinement
+
 ## beckingh (@Tyler123231)
 
-* Login UI
+* Login and create account UI
+* Refactor `Mood` class and create subclasses for each mood
