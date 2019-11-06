@@ -34,7 +34,7 @@ beckingh (@Tyler123231)
 
 ## Building
 
-*For team members, if you don't need to have access to the Firestore backend, you can simply download `google-services.json` from Slack pinned message.*
+*For team members, if you don't need to have access to the Firestore console, you can simply download `google-services.json` from Slack pinned message.*
 
 1. Clone this repository
 1. Create a Firebase project
