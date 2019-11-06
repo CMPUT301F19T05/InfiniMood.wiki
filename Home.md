@@ -34,13 +34,27 @@ beckingh (@Tyler123231)
 
 ## Building
 
-*For team members, if you don't need to have access to the backend, you can simply download `google-services.json` from Slack pinned message and put it inside `/src/app`.*
+*For team members, if you don't need to have access to the Firestore backend, you can simply download `google-services.json` from Slack pinned message.*
 
 1. Clone this repository
 1. Create a Firebase project
 1. Download `google-services.json` to `/src/app`
 1. Setup authentication and Firestore, Firestore rules can be found [here](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/etc/firestore-rules.txt)
+1. Create `keys.xml` as instructed below and put it inside ``
 1. Open `/src` in Android Studio and build
+
+### `keys.xml`
+
+*For team members, you can download `keys.xml` from Slack pinned message.*
+
+Replace `YOUR_GOOGLE_MAP_API_KEY` with your Google Map API key. You can create a key in your [Google API Console](https://console.developers.google.com/).
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_key" translatable="false">YOUR_GOOGLE_MAP_API_KEY</string>
+</resources>
+```
 
 ## Android Support
 
