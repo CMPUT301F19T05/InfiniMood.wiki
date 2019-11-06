@@ -40,7 +40,7 @@ beckingh (@Tyler123231)
 1. Create a Firebase project
 1. Download `google-services.json` to `/src/app`
 1. Setup authentication and Firestore, Firestore rules can be found [here](https://github.com/CMPUT301F19T05/InfiniMood/blob/master/etc/firestore-rules.txt)
-1. Create `keys.xml` as instructed below and put it inside ``
+1. Create `keys.xml` as instructed below and put it inside `/src/app/src/main/res/values`
 1. Open `/src` in Android Studio and build
 
 ### `keys.xml`
