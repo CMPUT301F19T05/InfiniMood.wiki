@@ -16,11 +16,11 @@
 
 ## Information Sources
 
-**Emoticons** : https://www.google.com/get/noto/help/emoji/
+**Emoticons** : [Google Noto Font](https://www.google.com/get/noto/help/emoji/)
 
-**Travis Config Starter Code** : https://eclass.srv.ualberta.ca/pluginfile.php/5404399/mod_resource/content/2/Travis%20CI%20Demo%20Instructions%20-%20UPDATED.pdf
+**Travis Config Starter Code** : [eClass Lab 8](https://eclass.srv.ualberta.ca/pluginfile.php/5404399/mod_resource/content/2/Travis%20CI%20Demo%20Instructions%20-%20UPDATED.pdf)
 
-**Travis Config Configuration** : https://stackoverflow.com/questions/40272884/running-android-emulator-with-noaudio-option-returns-qemu-system-i386-exe-au
+**Travis Config Configuration** : [Stackoverflow](https://stackoverflow.com/questions/40272884/running-android-emulator-with-noaudio-option-returns-qemu-system-i386-exe-au)
 
 ## License
 
