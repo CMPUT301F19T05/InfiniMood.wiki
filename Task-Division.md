@@ -18,6 +18,7 @@
 
 * Firestore setup for creating accounts and login
 * User profile UI
+* Add intent testing
 * Update wiki
 
 ## wfenton (@willfenton)
