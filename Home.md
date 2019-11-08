@@ -32,8 +32,6 @@ beckingh (@Tyler123231)
 
 [Sprint Planning](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Sprint-Planning)
 
-[Task Division](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Task-Division)
-
 ## Building
 
 1. Clone this repository
