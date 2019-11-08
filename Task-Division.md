@@ -20,13 +20,14 @@
 * Firestore setup for creating accounts and login
 * User profile UI
 * Add intent and unit tests and setup Travis
-* Update wiki
+* Polish and update wiki
 
 ## wfenton (@willfenton)
 
 * Firestore setup for storing moods
 * Reading mood history from Firestore
 * Styling, icon, and UI refinement
+* Update project backlog
 
 ## beckingh (@Tyler123231)
 
