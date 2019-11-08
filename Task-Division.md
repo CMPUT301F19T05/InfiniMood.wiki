@@ -32,3 +32,4 @@
 
 * Login and create account UI
 * Refactor `Mood` class and create subclasses for each mood
+* Mood map
