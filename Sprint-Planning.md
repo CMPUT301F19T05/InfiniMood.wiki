@@ -11,7 +11,10 @@
 
 ### Week of October 28th
 
-* Refine UI
-* Refactor `Mood` subclasses
+* Refinement and refactoring
+  * Refine UI
+  * Refactor `Mood` subclasses
+* Firebase work
+  * Store mood to Firebase
 
 ### Week of November 4th
