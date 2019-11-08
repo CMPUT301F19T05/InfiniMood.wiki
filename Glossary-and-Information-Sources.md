@@ -10,9 +10,13 @@
 
 **Emoticon** : An icon / symbol representing an emotional state. E.g. 😔 is the sad emoticon.
 
+**Emotional State** : The emotional state of the user, each state is uniquely represented by an emoticon and a color.
+
 **Following** : A is following B if A sent B a follow request and B accepted it. Users can see the most recent mood events of users that they are following.
 
 **Follower** : A is a follower of B if A is following B.
+
+**Social Situation** : The number of nearby people.
 
 ## Information Sources
 
