@@ -34,8 +34,6 @@ beckingh (@Tyler123231)
 
 ## Building
 
-*For team members, if you don't need to have access to the Firestore console, you can simply download `secrets.zip` from Slack pinned message, it contains both `google-services.json` and `keys.xml`.*
-
 1. Clone this repository
 1. Create a Firebase project
 1. Download `google-services.json` to `/src/app`
@@ -43,7 +41,7 @@ beckingh (@Tyler123231)
 1. Create `keys.xml` as instructed below and put it inside `/src/app/src/main/res/values`
 1. Open `/src` in Android Studio and build
 
-### `keys.xml`
+#### `keys.xml`
 
 Replace `YOUR_GOOGLE_MAP_API_KEY` with your Google Map API key. You can create a key in your [Google API Console](https://console.developers.google.com/).
 
@@ -53,6 +51,14 @@ Replace `YOUR_GOOGLE_MAP_API_KEY` with your Google Map API key. You can create a
     <string name="map_key" translatable="false">YOUR_GOOGLE_MAP_API_KEY</string>
 </resources>
 ```
+
+## Building for Team Members
+
+1. Clone this repository
+1. Download `secrets.zip` from Slack pinned message
+1. Put downloaded `secrets.zip` into the repository root
+1. Go to the repository root and run `unzip -o ./secrets.zip`
+1. Open `/src` in Android Studio and build
 
 ## Android Support
 
