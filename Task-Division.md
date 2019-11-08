@@ -19,7 +19,7 @@
 
 * Firestore setup for creating accounts and login
 * User profile UI
-* Add intent testing and setup Travis
+* Add intent and unit tests and setup Travis
 * Update wiki
 
 ## wfenton (@willfenton)
