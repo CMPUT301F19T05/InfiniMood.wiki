@@ -24,9 +24,10 @@
 
 ### Week of November 4th
 
-* Mood map setup
+* Location related setup
   * Get current location (jzong)
-  * 
+  * Add moods to map (beckingh)
+  * Add location to map (beckingh)
 * New UIs
   * Search users (taekun)
   * Following (taekun)
