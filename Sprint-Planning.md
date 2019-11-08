@@ -6,9 +6,12 @@
   * Login
   * Create account
   * Add/Edit Mood
-* Firebase work
+* Firebase setup
   * Authentication (create account and login)
 
 ### Week of October 28th
 
-### Week of November 25th
+* Refine UI
+* Refactor `Mood` subclasses
+
+### Week of November 4th
