@@ -30,6 +30,8 @@ beckingh (@Tyler123231)
 
 ## Project Part 3
 
+[Sprint Planning](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Sprint-Planning)
+
 [Task Division](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Task-Division)
 
 ## Building
