@@ -23,3 +23,19 @@
   * Get mood entries from Firebase (wfenton)
 
 ### Week of November 4th
+
+* Mood map setup
+  * Get current location (jzong)
+  * 
+* New UIs
+  * Search users (taekun)
+  * Following (taekun)
+  * Mood map (beckingh)
+* Testing and automation
+  * Travis (haiyang3)
+  * Unit tests (haiyang3)
+  * Intent tests (haiyang3)
+* Documentation
+  * Update wiki (haiyang3)
+  * Create Java Doc (wfenton)
+  * Refactoring and cleanup (wfenton, haiyang3)
