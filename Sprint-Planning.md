@@ -17,7 +17,7 @@
   * Refactor `Mood` subclasses (wfenton, beckingh)
   * New icon (wfenton)
 * New UIs
-  * Mood history (wfenton)
+  * Mood history (jnrizvi)
 * Firebase work
   * Store mood entries to Firebase (wfenton)
   * Get mood entries from Firebase (wfenton)
@@ -40,3 +40,4 @@
   * Update wiki (haiyang3)
   * Create Java Doc (wfenton)
   * Refactoring and cleanup (wfenton, haiyang3)
+  * Update UI mockup and storyboard (jnrizvi)
