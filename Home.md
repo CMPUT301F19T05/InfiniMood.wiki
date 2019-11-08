@@ -55,7 +55,7 @@ Replace `YOUR_GOOGLE_MAP_API_KEY` with your Google Map API key. You can create a
 ## Building for Team Members
 
 1. Clone this repository
-1. Download `secrets.zip` from Slack pinned message
+1. Download `secrets.zip` from Slack pinned message or email
 1. Put downloaded `secrets.zip` into the repository root
 1. Go to the repository root and run `unzip -o ./secrets.zip`
 1. If you need to access Firebase console, copy your own `google-services.json` to `/src/app`
