@@ -3,6 +3,7 @@
 ## taekun (@luketk97)
 
 * Following UI
+* Search users
 
 ## jzong (@jonong1)
 
@@ -18,7 +19,7 @@
 
 * Firestore setup for creating accounts and login
 * User profile UI
-* Add intent testing
+* Add intent testing and setup Travis
 * Update wiki
 
 ## wfenton (@willfenton)
