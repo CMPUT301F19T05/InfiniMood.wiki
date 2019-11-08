@@ -14,7 +14,11 @@
 * Refinement and refactoring
   * Refine UI
   * Refactor `Mood` subclasses
+  * New icon
+* New UIs
+  * Mood history
 * Firebase work
-  * Store mood to Firebase
+  * Store mood entries to Firebase
+  * Get mood entries from Firebase
 
 ### Week of November 4th
