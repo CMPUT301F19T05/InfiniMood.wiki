@@ -52,7 +52,7 @@
   *  Storyboard (jnrizvi)
   *  UI Mockup (jnrizvi)
   *  Mood event details fragment (jnrizvi*)
-  *  Navbar (member assigned)
+  *  Navbar (jnrizvi*)
   
   *  Upload Images (taekun)
   *  Store Images on Firebase (taekun)
