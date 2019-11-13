@@ -26,7 +26,7 @@ ___
 ___
 **Mood** : Crying
 
-**Emoticon** : :cry:  
+**Emoticon** : :joy:  
 
 **Accent Colour** : ![#4d6ec9](https://placehold.it/20/4d6ec9/000000?text=+) `#4d6ec9`
 ___
