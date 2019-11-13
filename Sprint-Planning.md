@@ -50,8 +50,19 @@
   *  Change location of mood events (member assigned)
   *  Mood history for following users (member assigned)
   *  Delete mood events (member assigned)
-  *  Task (member assigned)
-  *  Task (member assigned)
+  *  Filter mood history (member assigned)
+  *  Navbar (member assigned)
+  *  Back buttons (jnrizvi)
+  *  Emoticons as map pins (member assigned)
+  *  Mood event details fragment (member assigned)
+  *  Storyboard (member assigned)
+  *  UI Mockup (member assigned)
+  *  Intent tests (member assigned)
+  *  Unit tests (member assigned)
+  *  Product backlog (member assigned)
+  *  Update UML (member assigned)
+  *  Filter mood map by mood (member assigned)
+
 ### Week of November 18th
   *  Task (member assigned)
 
