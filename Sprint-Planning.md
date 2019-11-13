@@ -43,15 +43,19 @@
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
+  *  Controller Refactor (member assigned)
+  *  Edit Moods (member assigned)
+  *  Upload Images (member assigned)
+  *  Store Images on Firebase (member assigned)
+  *  Change location of mood events (member assigned)
+  *  Mood history for following users (member assigned)
+  *  Delete mood events (member assigned)
   *  Task (member assigned)
   *  Task (member assigned)
-
 ### Week of November 18th
-  *  Task (member assigned)
   *  Task (member assigned)
 
 ### Week of November 25th
-  *  Task (member assigned)
   *  Task (member assigned)
 
 ### Due November 29th
