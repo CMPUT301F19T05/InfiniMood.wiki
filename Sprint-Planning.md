@@ -41,3 +41,17 @@
   * Create Java Doc (wfenton)
   * Refactoring and cleanup (wfenton, haiyang3)
   * Update UI mockup and storyboard (jnrizvi)
+
+### Week of November 11th
+  *  Task (member assigned)
+  *  Task (member assigned)
+
+### Week of November 18th
+  *  Task (member assigned)
+  *  Task (member assigned)
+
+### Week of November 25th
+  *  Task (member assigned)
+  *  Task (member assigned)
+
+### Due November 29th
