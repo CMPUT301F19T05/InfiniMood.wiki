@@ -43,7 +43,7 @@
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
-  *  Controller Refactor (member assigned)
+  *  Controller Refactor (willfenton)
   *  Edit Moods (member assigned)
   *  Upload Images (member assigned)
   *  Store Images on Firebase (member assigned)
