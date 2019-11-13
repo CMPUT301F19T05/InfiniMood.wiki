@@ -43,25 +43,35 @@
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
-  *  Controller Refactor (willfenton)
-  *  Edit Moods (willfenton)
+  *  Change location of mood events (beckingh)
+  *  Emoticons as map pins (beckingh)
+
+  *  Update UML (haiyang3)
+  
+  *  Back buttons (jnrizvi)
+  *  Storyboard (jnrizvi)
+  *  UI Mockup (jnrizvi)
+  *  Mood event details fragment (jnrizvi*)
+  *  Navbar (member assigned)
+  
   *  Upload Images (taekun)
   *  Store Images on Firebase (taekun)
-  *  Change location of mood events (beckingh)
+  
+  *  Controller Refactor (willfenton)
+  *  Edit Moods (willfenton)
+
   *  Mood history for following users (member assigned)
   *  Delete mood events (member assigned)
   *  Filter mood history (member assigned)
   *  Filter mood map by mood (member assigned)
-  *  Navbar (member assigned)
-  *  Back buttons (jnrizvi)
-  *  Emoticons as map pins (beckingh)
-  *  Mood event details fragment (jnrizvi*)
-  *  Storyboard (jnrizvi)
-  *  UI Mockup (jnrizvi)
+  
+  
+  
+  
   *  Intent tests (member assigned)
   *  Unit tests (member assigned)
   *  Product backlog (willfenton)
-  *  Update UML (haiyang3)
+  
 
 ### Week of November 18th
   *  Task (member assigned)
