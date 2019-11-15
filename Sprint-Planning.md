@@ -57,8 +57,10 @@
   *  Upload Images (taekun)
   *  Store Images on Firebase (taekun)
   
-  *  Controller Refactor (willfenton)
+  *  Firebase controller refactor (willfenton)
+  *  Activity controller Refactor (willfenton)
   *  Edit Moods (willfenton)
+  *  Finish authentication and account creation  (willfenton)
 
   *  Mood history for following users (member assigned)
   *  Delete mood events (member assigned)
