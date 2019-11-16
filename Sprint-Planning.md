@@ -51,11 +51,11 @@
   *  Back buttons (jnrizvi)
   *  Storyboard (jnrizvi)
   *  UI Mockup (jnrizvi)
-  *  Mood event details fragment (jnrizvi*)
   *  Navbar (jnrizvi*)
   
   *  Upload Images (taekun)
   *  Store Images on Firebase (taekun)
+  *  Mood event details fragment (taekun)
   
   *  Firebase controller refactor (willfenton)
   *  Activity controller Refactor (willfenton)
