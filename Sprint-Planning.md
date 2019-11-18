@@ -43,42 +43,32 @@
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
-  *  Change location of mood events (beckingh)
-  *  Emoticons as map pins (beckingh)
-
-  *  Update UML (haiyang3)
-  
-  *  Back buttons (jnrizvi)
-  *  Storyboard (jnrizvi)
-  *  UI Mockup (jnrizvi)
-  *  Navbar (jnrizvi*)
-  
-  *  Upload Images (taekun)
-  *  Store Images on Firebase (taekun)
-  *  Mood event details fragment (taekun)
-  
-  *  Firebase controller refactor (willfenton)
-  *  Activity controller Refactor (willfenton)
-  *  Edit Moods (willfenton)
-  *  Finish authentication and account creation  (willfenton)
-
-  *  Mood history for following users (member assigned)
-  *  Delete mood events (member assigned)
-  *  Filter mood history (member assigned)
-  *  Filter mood map by mood (member assigned)
-  
-  
-  
-  
-  *  Intent tests (member assigned)
-  *  Unit tests (member assigned)
-  *  Product backlog (willfenton)
-  
+*  Change location of mood events (beckingh)
+*  Emoticons as map pins (beckingh)
+*  Update UML (haiyang3)
+*  Back buttons (jnrizvi)
+*  Storyboard (jnrizvi)
+*  UI Mockup (jnrizvi)
+*  Navbar (jnrizvi*)
+*  Upload Images (taekun)
+*  Store Images on Firebase (taekun)
+*  Mood event details fragment (taekun)
+*  Firebase controller refactor (willfenton)
+*  Activity controller Refactor (willfenton)
+*  Edit Moods (willfenton)
+*  Finish authentication and account creation  (willfenton)
+*  Mood history for following users (member assigned)
+*  Delete mood events (member assigned)
+*  Filter mood history (member assigned)
+*  Filter mood map by mood (member assigned)
+*  Intent tests (haiyang3)
+*  Unit tests (haiyang3)
+*  Product backlog (willfenton)
 
 ### Week of November 18th
-  *  Task (member assigned)
+*  Task (member assigned)
 
 ### Week of November 25th
-  *  Task (member assigned)
+*  Task (member assigned)
 
 ### Due November 29th
