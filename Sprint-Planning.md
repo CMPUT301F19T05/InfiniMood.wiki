@@ -58,7 +58,7 @@
 *  Edit Moods (willfenton)
 *  Finish authentication and account creation  (willfenton)
 *  Mood history for following users (member assigned)
-*  Delete mood events (member assigned)
+*  Delete mood events (haiyang3)
 *  Filter mood history (member assigned)
 *  Filter mood map by mood (member assigned)
 *  Intent tests (haiyang3)
