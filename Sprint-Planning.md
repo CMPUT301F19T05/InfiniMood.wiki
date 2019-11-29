@@ -56,16 +56,25 @@
   * Maintain existing tests (haiyang3)
 * Bug fixes and polishing
   * Polish mood map (beckingh)
+  * UI redesign (jnrizvi)
 * Features
   * Delete mood events (haiyang3)
+  * Edit mood (willfenton)
 
 ### Week of November 25th
 
+* Bug fixes and polishing
+  * UI polishing (jnrizvi)
+  * Add mood crash fixes (willfenton)
+  * Delete moods should delete associated image (willfenton)
+* Features
+  * Mood history of people you follow (taekun)
 * Documentation and refactoring
   * Add JavaDoc (beckingh)
   * MVC refactoring (haiyang3)
   * Update UML (haiyang3)
   * Update UI mockup and storyboard (jnrizvi)
+  * Update product backlog (willfenton)
 * Testing and automation
   * Add intent tests (haiyang3)
   * Add unit tests (haiyang3)
