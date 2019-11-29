@@ -44,6 +44,32 @@
 
 ### Week of November 11th
 
+* Bug fixes and polishing
+  * Ensure unique username (willfenton)
+* Features
+  * Reject follow request (willfenton)
+  * Add photo (taekun)
+
+### Week of November 18th
+
+*  Maintain existing tests (haiyang3)
+*  Delete mood events (haiyang3)
+
+### Week of November 25th
+
+*  Add JavaDoc (beckingh)
+*  MVC refactoring (haiyang3)
+*  Update UML (haiyang3)
+*  Add intent tests (haiyang3)
+*  Add unit tests (haiyang3)
+
+### Due November 29th
+
+
+## Temporary
+
+
+
 *  Change location of mood events (beckingh)
 *  Emoticons as map pins (beckingh)
 *  Back buttons (jnrizvi)
@@ -61,18 +87,3 @@
 *  Filter mood history (jzong)
 *  Filter mood map by mood (jzong)
 *  Product backlog (willfenton)
-
-### Week of November 18th
-
-*  Maintain existing tests (haiyang3)
-*  Delete mood events (haiyang3)
-
-### Week of November 25th
-
-*  Add JavaDoc (beckingh)
-*  MVC refactoring (haiyang3)
-*  Update UML (haiyang3)
-*  Add intent tests (haiyang3)
-*  Add unit tests (haiyang3)
-
-### Due November 29th
