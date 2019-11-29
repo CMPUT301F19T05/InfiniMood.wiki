@@ -52,16 +52,23 @@
 
 ### Week of November 18th
 
-*  Maintain existing tests (haiyang3)
-*  Delete mood events (haiyang3)
+* Testing and automation
+  * Maintain existing tests (haiyang3)
+* Bug fixes and polishing
+  * Polish mood map (beckingh)
+* Features
+  * Delete mood events (haiyang3)
 
 ### Week of November 25th
 
-*  Add JavaDoc (beckingh)
-*  MVC refactoring (haiyang3)
-*  Update UML (haiyang3)
-*  Add intent tests (haiyang3)
-*  Add unit tests (haiyang3)
+* Documentation and refactoring
+  * Add JavaDoc (beckingh)
+  * MVC refactoring (haiyang3)
+  * Update UML (haiyang3)
+  * Update UI mockup and storyboard (jnrizvi)
+* Testing and automation
+  * Add intent tests (haiyang3)
+  * Add unit tests (haiyang3)
 
 ### Due November 29th
 
