@@ -70,12 +70,14 @@
   * Polish mood history UI (taekun)
   * Social situation can be none (willfenton)
   * Update Firebase rules (willfenton)
+  * Polish user profile UI (jnrizvi)
 * Features
   * Mood history of people you follow (taekun)
   * Take photo with camera (taekun)
   * Filter on mood history (jzong)
   * Mood map of people you follow (willfenton)
   * Profile pictures (beckingh)
+  * View profile of people you follow (taekun)
 * Documentation and refactoring
   * Add JavaDoc (beckingh)
   * Modern MVC refactoring (haiyang3)
@@ -87,26 +89,3 @@
   * Add unit tests (haiyang3)
 
 ### Due November 29th
-
-
-## Temporary
-
-
-
-*  Change location of mood events (beckingh)
-*  Emoticons as map pins (beckingh)
-*  Back buttons (jnrizvi)
-*  Storyboard (jnrizvi)
-*  UI Mockup (jnrizvi)
-*  Navbar (jnrizvi)
-*  Upload Images (taekun)
-*  Store Images on Firebase (taekun)
-*  Mood event details fragment (taekun)
-*  Mood history for following users (taekun)
-*  Firebase controller refactor (willfenton)
-*  Activity controller Refactor (willfenton)
-*  Edit Moods (willfenton)
-*  Finish authentication and account creation  (willfenton)
-*  Filter mood history (jzong)
-*  Filter mood map by mood (jzong)
-*  Product backlog (willfenton)
