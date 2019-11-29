@@ -2,7 +2,7 @@
 
 Note: Colors are used to distinguish between crossing lines, colors do not have any special meanings.
 
-Note: The UML below depicts our plan, the existing code will be refactored in the future to properly follow the MVC pattern.
+We learnt about modern MVC very late, so we did not have time to refactor everything. We refactored `LoginActivity` and `CreateAccountActivity`, other classes are left as-is. The UML diagram below reflect the structure of the existing code. 
 
 *Click image to zoom*
 
