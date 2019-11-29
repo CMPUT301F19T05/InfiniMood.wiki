@@ -48,7 +48,7 @@
   * Ensure unique username (willfenton)
 * Features
   * Reject follow request (willfenton)
-  * Add photo to moods (taekun)
+  * Add photo to moods (taekun / willfenton)
 
 ### Week of November 18th
 
@@ -71,12 +71,14 @@
   * Fix social situation is not optional (willfenton)
   * Update Firebase rules (willfenton)
   * Redesign user profile UI (jnrizvi)
+  * Redesign add / edit UI (willfenton)
+  * Combine mood history and mood map (willfenton)
 * Features
-  * See mood history of people you follow (taekun)
+  * See mood history of people you follow (taekun / willfenton)
   * Take photo with camera (taekun)
-  * Filter on mood history (jzong)
+  * Filter on mood history (jzong / willfenton)
   * Mood map of people you follow (willfenton)
-  * Profile pictures (beckingh)
+  * Profile pictures (willfenton / beckingh)
   * View profile of other users (taekun)
 * Documentation and refactoring
   * Add and update JavaDoc (beckingh)
