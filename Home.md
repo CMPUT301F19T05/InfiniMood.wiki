@@ -32,6 +32,10 @@ beckingh (@Tyler123231)
 
 [Sprint Planning](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Sprint-Planning)
 
+## Project Part 4
+
+[Known Issues](https://github.com/CMPUT301F19T05/InfiniMood/wiki/Known-Issues)
+
 ## Building
 
 1. Clone this repository
