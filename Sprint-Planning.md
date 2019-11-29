@@ -38,14 +38,13 @@
   * Intent tests (haiyang3)
 * Documentation
   * Update wiki (haiyang3)
-  * Create Java Doc (wfenton)
+  * Create JavaDoc (wfenton)
   * Refactoring and cleanup (wfenton, haiyang3)
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
 *  Change location of mood events (beckingh)
 *  Emoticons as map pins (beckingh)
-*  Update UML (haiyang3)
 *  Back buttons (jnrizvi)
 *  Storyboard (jnrizvi)
 *  UI Mockup (jnrizvi)
@@ -58,17 +57,18 @@
 *  Activity controller Refactor (willfenton)
 *  Edit Moods (willfenton)
 *  Finish authentication and account creation  (willfenton)
-*  Delete mood events (haiyang3)
 *  Filter mood history (jzong)
 *  Filter mood map by mood (jzong)
-*  Intent tests (haiyang3)
-*  Unit tests (haiyang3)
 *  Product backlog (willfenton)
 
 ### Week of November 18th
-*  Task (member assigned)
+*  Maintain existing tests (haiyang3)
+*  Delete mood events (haiyang3)
 
 ### Week of November 25th
-*  Task (member assigned)
+*  MVC refactoring (haiyang3)
+*  Update UML (haiyang3)
+*  Add intent tests (haiyang3)
+*  Add unit tests (haiyang3)
 
 ### Due November 29th
