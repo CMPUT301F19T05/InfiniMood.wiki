@@ -44,11 +44,11 @@
 
 ### Week of November 11th
 
-* Bug fixes and polishing
+* Bug fixes
   * Ensure unique username (willfenton)
 * Features
   * Reject follow request (willfenton)
-  * Add photo (taekun)
+  * Add photo to moods (taekun)
 
 ### Week of November 18th
 
@@ -58,34 +58,35 @@
   * Polish mood map (beckingh)
   * UI redesign (jnrizvi)
 * Features
-  * Delete mood events (haiyang3)
-  * Edit mood (willfenton)
+  * Delete moods (haiyang3)
+  * Edit moods (willfenton)
 
 ### Week of November 25th
 
 * Bug fixes and polishing
-  * UI polishing (jnrizvi)
-  * Add mood crash fixes (willfenton)
-  * Delete moods should delete associated image (willfenton)
-  * Polish mood history UI (taekun)
-  * Social situation can be none (willfenton)
+  * UI cleanup and polishing (jnrizvi)
+  * Fix add mood crash (willfenton)
+  * Fix delete moods does not delete associated image (willfenton)
+  * Redesign mood history UI (taekun)
+  * Fix social situation is not optional (willfenton)
   * Update Firebase rules (willfenton)
-  * Polish user profile UI (jnrizvi)
+  * Redesign user profile UI (jnrizvi)
 * Features
-  * Mood history of people you follow (taekun)
+  * See mood history of people you follow (taekun)
   * Take photo with camera (taekun)
   * Filter on mood history (jzong)
   * Mood map of people you follow (willfenton)
   * Profile pictures (beckingh)
-  * View profile of people you follow (taekun)
+  * View profile of other users (taekun)
 * Documentation and refactoring
-  * Add JavaDoc (beckingh)
+  * Add and update JavaDoc (beckingh)
   * Modern MVC refactoring (haiyang3)
   * Update UML (haiyang3)
   * Update UI mockup and storyboard (jnrizvi)
   * Update product backlog (willfenton)
+  * Update and polish wiki (haiyang3)
 * Testing and automation
-  * Add intent tests (haiyang3)
   * Add unit tests (haiyang3)
+  * Add intent tests (haiyang3)
 
 ### Due November 29th
