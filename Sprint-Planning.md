@@ -43,12 +43,13 @@
   * Update UI mockup and storyboard (jnrizvi)
 
 ### Week of November 11th
+
 *  Change location of mood events (beckingh)
 *  Emoticons as map pins (beckingh)
 *  Back buttons (jnrizvi)
 *  Storyboard (jnrizvi)
 *  UI Mockup (jnrizvi)
-*  Navbar (jnrizvi*)
+*  Navbar (jnrizvi)
 *  Upload Images (taekun)
 *  Store Images on Firebase (taekun)
 *  Mood event details fragment (taekun)
@@ -62,10 +63,13 @@
 *  Product backlog (willfenton)
 
 ### Week of November 18th
+
 *  Maintain existing tests (haiyang3)
 *  Delete mood events (haiyang3)
 
 ### Week of November 25th
+
+*  Add JavaDoc (beckingh)
 *  MVC refactoring (haiyang3)
 *  Update UML (haiyang3)
 *  Add intent tests (haiyang3)
