@@ -71,7 +71,7 @@
   * Fix social situation is not optional (willfenton)
   * Update Firebase rules (willfenton)
   * Redesign user profile UI (jnrizvi)
-  * Redesign add / edit UI (willfenton)
+  * Redesign add / edit mood UI (willfenton)
   * Combine mood history and mood map (willfenton)
 * Features
   * See mood history of people you follow (taekun / willfenton)
